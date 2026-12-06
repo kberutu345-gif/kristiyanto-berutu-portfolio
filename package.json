@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-kristiyanto-berutu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Executive Portfolio and International ATS 1-Page CV for Kristiyanto Berutu, MD, MM",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "optimize:images": "node scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "sharp": "^0.34.1",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}

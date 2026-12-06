@@ -1,0 +1,198 @@
+{
+  "identity": {
+    "fullName": "Kristiyanto Berutu, MD, MM",
+    "shortTitle": "Physician-Builder • Primary Care QI & MCH Lead",
+    "limbicHeadline": "Launch a Patient Intake & Triage App with $0 monthly server cost.",
+    "heroSummary": "Built from 20+ years of frontline clinic governance. Deploy a white-label WhatsApp & Google Sheets booking system for your clinic, or license the non-diagnostic starter kit for global clients.",
+    "statusPill": "PRACTICING PHYSICIAN (MD, MM) • CLINIC OWNER • BUILDER",
+    "location": "Cianjur, West Java, Indonesia (UTC+7)",
+    "contact": {
+      "emailParts": ["kberutu345", "gmail.com"],
+      "whatsappParts": ["62", "813", "6411", "6115"],
+      "linkedin": "https://www.linkedin.com/in/kristiyanto-berutu-md/"
+    },
+    "assets": {
+      "heroPortrait": "/images/hero-white-coat-dark.png",
+      "heroPortraitWebp": "/images/hero-white-coat-dark.webp",
+      "executivePortrait": "/images/executive-navy-suit.jpg",
+      "executivePortraitWebp": "/images/executive-navy-suit.webp",
+      "avatarWebp": "/images/executive-navy-suit-avatar.webp",
+      "ogPortrait": "/images/og-clinical-corridor.jpg",
+      "ogPortraitOriginal": "/images/clinical-corridor-white-coat.jpg",
+      "appScreens": [
+        "/images/app-screen-1.webp",
+        "/images/app-screen-2.webp",
+        "/images/app-screen-3.webp"
+      ]
+    }
+  },
+  "heroMetrics": [
+    {
+      "value": "$0 / Rp0",
+      "label": "Monthly server & database fees"
+    },
+    {
+      "value": "0% Under-Triage",
+      "label": "Validated across 152 clinical test cases"
+    },
+    {
+      "value": "Top-Accredited",
+      "label": "Built by a Paripurna Clinic Director (MD, MM)"
+    }
+  ],
+  "ecosystem": {
+    "title": "3-Stage Maternal & Newborn Safety Ecosystem",
+    "subtitle": "End-to-end clinical workflows engineered from frontline primary care—covering pre-arrival patient triage, intrapartum delivery-room safety, and post-discharge closed-loop follow-up."
+  },
+  "flagshipSystems": [
+    {
+      "id": "klinik-cagak-kia-pwa",
+      "stage": 1,
+      "tier": "production",
+      "badge": "STAGE 1: PRE-ARRIVAL • LIVE PRODUCTION PWA",
+      "title": "Klinik Cagak KIA — 24/7 Maternal Triage & Home-Care PWA (v24)",
+      "tagline": "Live outpatient maternal triage, GPS home-visit booking, and digital visit passport deployed at Klinik Pratama Cagak.",
+      "highlights": [
+        "Deterministic severity guardrail (GREEN / YELLOW / RED_ACTIVE / RED_HOSPITAL) verified across 152/152 Pre-Clinical Vignettes (60 main, 40 holdout, 52 adversarial; 0% under-triage, 0% false-red) with Indonesian & Sundanese natural-language/voice intake.",
+        "Zero-cost serverless stack (Vercel + Google Sheets + WhatsApp) with offline-first PWA reliability, GPS 0–5 km home-visit booking, audio guidance, honest referral boundaries, and digital visit passport.",
+        "Modular architecture ready to deploy as a White-Label Clinic PWA (Indonesia) or Non-Diagnostic Clinic Intake Kit (Global USD)."
+      ],
+      "verification": "152/152 Pre-Clinical Vignettes passed • 100% triage color accuracy • 0% under-triage • 0% false-red.",
+      "links": {
+        "liveApp": "https://klinikcagak.my.id/"
+      }
+    },
+    {
+      "id": "qit-kia-suite",
+      "stage": 2,
+      "tier": "internal-pilot",
+      "badge": "STAGE 2: IN-FACILITY • MODULAR GAS SUITE (DEC 2026 INTERNAL PILOT)",
+      "title": "QIT KIA — Intrapartum & Delivery Room Quality Suite",
+      "tagline": "Modular Google Apps Script quality suite aligning delivery-room workflows with primary-care Maternal & Child Health safety indicators.",
+      "summary": "Built as a lightweight, zero-subscription Google Apps Script suite covering admission HPP/asphyxia risk screening, delivery room management, partograph adherence, and VSS preeclampsia/eclampsia early warning. Modules are built and scheduled to enter internal pilot testing at Klinik Pratama Cagak starting December 2026.",
+      "modules": [
+        "Admission HPP & Asphyxia Risk Screening",
+        "Delivery Room Management",
+        "Partograph Adherence",
+        "VSS Preeclampsia / Eclampsia Early Warning",
+        "Postpartum Hemorrhage (PPH/HPP) Response",
+        "Neonatal Asphyxia Readiness"
+      ]
+    },
+    {
+      "id": "newborn-screening-engine",
+      "stage": 3,
+      "tier": "verified-prototype",
+      "badge": "STAGE 3: POST-DISCHARGE • VERIFIED PROTOTYPE (141 CHECKS)",
+      "title": "Newborn Screening Follow-Up Case Engine (v6.4b)",
+      "tagline": "Closing post-discharge screening-to-care delays for Congenital Hypothyroidism (CH/SHK) and G6PD deficiency—forming the bridge to maternal-newborn follow-up CRM.",
+      "highlights": [
+        "Thin deterministic layer above ASIK/SIRENE registries closing a 108-day simulated G6PD follow-up gap via 8 case statuses and named role owners.",
+        "Frozen v5 rule engine + v6.4b UI with zero AI at runtime: 75% yellow warning, overdue red supervisor escalation, mandatory physician closure.",
+        "Strict PII rejection on import (anonymous case codes only), consent-locked Indonesian/Sundanese WhatsApp drafts, and Policy Simulator."
+      ],
+      "verification": "141 automated logic checks passed • 1,200-step randomized simulation (0 rule violations) • Anonymous survey of 33 community health centers (puskesmas) in Cianjur.",
+      "honestStatus": "Bridge toward maternal-newborn follow-up CRM; working prototype on 30 simulated cases with 3-month district pilot pending written District Health Office approval. Built with AI coding assistance (Claude); all clinical logic and verification authored independently.",
+      "media": {
+        "youtubeId": "ejm3rMdjuno",
+        "youtubeUrl": "https://youtu.be/ejm3rMdjuno"
+      },
+      "links": {
+        "prototypeV64b": "https://script.google.com/macros/s/AKfycbwc7e6eDVrpUImKC4-5jpy8Q2yZscYIkEYIPRlDIOabGMILo9jG1qwY52T7gATv7LLycQ/exec",
+        "solutionDeckPdf": "https://storage.googleapis.com/vision-hack2skill-production/innovator/USER01502569/1795188640299-H2SDeckNewbornScreeningCaseEngine6.pdf",
+        "techDocEn": "https://drive.google.com/file/d/1DMfVbklvQy-wRvoNwKFQhvJmormpl9aJ/view?usp=sharing",
+        "frozenEngineV5": "https://script.google.com/macros/s/AKfycbw9MHOECXVs37UB54pjY7xfTPSndYQByRcWCr15aqgU_vUPiu10jbxyowzNKw9GIhn5uw/exec"
+      }
+    }
+  ],
+  "productTracks": [
+    {
+      "id": "white-label-id",
+      "title": "White-Label 24/7 Clinic & Midwife App",
+      "subtitle": "Stop losing night-shift patients to slow manual WhatsApp replies.",
+      "deliverables": [
+        "Branded with your clinic name, logo, WhatsApp & GPS zone",
+        "Patient triage, appointment booking & digital visit passport",
+        "Connected to your own Google Sheets (setup in 1 business day)"
+      ]
+    },
+    {
+      "id": "intake-kit-global",
+      "title": "Non-Diagnostic Clinic Intake Starter Kit",
+      "subtitle": "Ship a high-converting healthcare booking PWA for clients without SaaS bloat.",
+      "deliverables": [
+        "Clean English serverless codebase (Vercel + Sheets + WhatsApp)",
+        "Built-in GPS radius quote calculator & digital visit passport",
+        "Non-diagnostic intake flow (avoids FDA/HIPAA clinical device traps)"
+      ]
+    },
+    {
+      "id": "async-guardrail",
+      "title": "Async Clinical Guardrail & Workflow Design",
+      "description": "Written deterministic triage rulebooks and pre-clinical safety test scenarios delivered asynchronously via structured documentation."
+    }
+  ],
+  "capabilities": [
+    {
+      "index": "01",
+      "title": "Primary Care QI Collaboratives & MCH Systems",
+      "description": "Leading Maternal & Child Health (Cluster 2) and Basic Emergency Obstetric-Neonatal Care (PONED) governance at UPTD Puskesmas Haurwangi since 2019—coordinating village midwives, referral pathways, and closed-loop clinical audits."
+    },
+    {
+      "index": "02",
+      "title": "Clinic Governance & Highest National Accreditation",
+      "description": "Founder and Director of Klinik Pratama Cagak & Apotek Zagzag (2017–Present; National Health Insurance / BPJS partner), earning Indonesia's Highest National Primary-Care Accreditation (\"Paripurna\", 2023)."
+    },
+    {
+      "index": "03",
+      "title": "Clinical Teaching, Simulation & Workforce Coaching",
+      "description": "Preceptor at an official clinical teaching site for the Faculty of Medicine, Universitas Padjadjaran (FK Unpad); coaching clinic managers, physicians, midwives, and nurses in accreditation readiness and maternal-neonatal safety."
+    },
+    {
+      "index": "04",
+      "title": "Rule-Based Clinical & Patient-Intake Workflow Design",
+      "description": "Translating frontline clinical SOPs into zero-hallucination, zero-server-cost digital safety tools and ethical patient-intake PWAs built for low-resource and independent clinics."
+    }
+  ],
+  "credentials": {
+    "experience": [
+      {
+        "role": "Senior Civil-Service Physician — MCH (Cluster 2) & PONED Lead",
+        "organization": "Cianjur District Health Office (UPTD Puskesmas Haurwangi since 2019)",
+        "period": "Apr 2006 – Present",
+        "highlights": "20+ years frontline public health leadership; leading Maternal & Child Health (Cluster 2) quality governance and PONED coordination; previously led Clinical Care Governance across multidisciplinary primary care teams."
+      },
+      {
+        "role": "Founder & Clinic Director",
+        "organization": "Klinik Pratama Cagak & Apotek Zagzag, Karangtengah, Cianjur",
+        "period": "Apr 2017 – Present",
+        "highlights": "Outpatient general, dental, and 24/7 maternity clinic with integrated pharmacy (National Health Insurance / BPJS partner). Led facility to Highest National Primary-Care Accreditation (\"Paripurna\", 2023) and FK Unpad official teaching-site designation."
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Management (MM), General Management",
+        "institution": "Harapan Bangsa Business School, Bandung",
+        "period": "2023 – 2025"
+      },
+      {
+        "degree": "Doctor of Medicine (MD / Medical Professional Degree)",
+        "institution": "Faculty of Medicine, Universitas Padjadjaran (UNPAD)",
+        "period": "1995 – 2002"
+      }
+    ],
+    "certifications": [
+      "ATLS",
+      "ACLS",
+      "GELS",
+      "WHO IMCI / IMNCI (MTBS/MTBM)",
+      "OB/GYN Ultrasound",
+      "Cervical IVA Screening"
+    ],
+    "languages": [
+      "Indonesian (Native)",
+      "English (Professional Working Proficiency)",
+      "Sundanese (Clinical Fluency)"
+    ]
+  }
+}

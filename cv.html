@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kristiyanto Berutu, MD, MM — Executive CV (1-Page ATS)</title>
+  <meta
+    name="description"
+    content="ATS-friendly 1-page Executive CV for Kristiyanto Berutu, MD, MM — Physician-Builder and Primary Care Quality Improvement & Maternal-Child Health Lead."
+  />
+  <meta name="author" content="Kristiyanto Berutu, MD, MM" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Clean ATS-safe editorial font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+  />
+
+  <link rel="stylesheet" href="/src/styles/cv.css" />
+</head>
+<body>
+  <!-- Screen-only Action Toolbar (hidden automatically on print / PDF export) -->
+  <header class="cv-toolbar" aria-label="CV actions">
+    <div class="cv-toolbar-inner">
+      <a href="/" class="cv-back-link">
+        <span aria-hidden="true">←</span> Back to Portfolio
+      </a>
+      <div class="cv-toolbar-actions">
+        <span class="cv-toolbar-note">ATS-FRIENDLY • PRINT-READY A4 &amp; US LETTER</span>
+        <button type="button" id="print-cv-btn" class="cv-print-btn">
+          Download / Print PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Screen-only localhost warning banner (revealed by cv.js on localhost/127.0.0.1, never printed) -->
+  <div id="cv-localhost-banner" class="cv-preview-banner" role="status" hidden>
+    Preview mode — deploy to live URL before exporting final PDF
+  </div>
+
+  <!-- Single-Column International Executive CV Sheet -->
+  <main class="cv-sheet" aria-label="Executive Curriculum Vitae">
+    <!-- Header Block (Strictly NO photo, NO DOB, NO marital status) -->
+    <header class="cv-header">
+      <h1 class="cv-name">KRISTIYANTO BERUTU, MD, MM</h1>
+      <p class="cv-subtitle">
+        Physician-Builder • Primary Care Quality Improvement (QI) &amp; Maternal-Child Health (MCH) Lead
+      </p>
+      <p class="cv-contact-line">
+        <span>Cianjur, West Java, Indonesia (Async Remote: UTC+7)</span>
+        <span class="cv-sep" aria-hidden="true">|</span>
+        <a id="cv-email-link" href="#cv-email-link">Email available with JavaScript</a>
+        <span class="cv-sep" aria-hidden="true">|</span>
+        <a
+          href="https://www.linkedin.com/in/kristiyanto-berutu-md/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >linkedin.com/in/kristiyanto-berutu-md</a>
+        <span id="cv-portfolio-wrap" class="cv-portfolio-wrap">
+          <span class="cv-sep" aria-hidden="true">|</span>
+          <span>Portfolio: <a id="cv-portfolio-link" href="/">Portfolio</a></span>
+        </span>
+      </p>
+    </header>
+
+    <!-- 1. EXECUTIVE SUMMARY (Locked to max 3 lines) -->
+    <section class="cv-section" aria-labelledby="cv-summary-heading">
+      <h2 id="cv-summary-heading" class="cv-section-title">Executive Summary</h2>
+      <p class="cv-paragraph">
+        Frontline physician (<strong>20+ years public-sector leadership</strong>) and <strong>top-accredited primary-care Clinic Director (MM)</strong>—a physician-builder creating rule-based, zero-hallucination clinical and patient-intake workflows verified across <strong>152/152 pre-clinical vignettes (0% under-triage)</strong> and <strong>141 automated logic checks (0 violations)</strong>.
+      </p>
+    </section>
+
+    <!-- 2. 3-STAGE MATERNAL & NEWBORN SAFETY ECOSYSTEM -->
+    <section class="cv-section" aria-labelledby="cv-systems-heading">
+      <h2 id="cv-systems-heading" class="cv-section-title">3-Stage Maternal &amp; Newborn Safety Ecosystem</h2>
+
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3 class="cv-entry-title">Stage 1: Klinik Cagak KIA — 24/7 Maternal Triage &amp; Home-Care PWA (v24)</h3>
+          <span class="cv-entry-meta">
+            Live Production (<a href="https://klinikcagak.my.id/" target="_blank" rel="noopener noreferrer">klinikcagak.my.id</a>)
+          </span>
+        </div>
+        <ul class="cv-list">
+          <li>
+            Built a deterministic severity guardrail (GREEN/YELLOW/RED) with ID–Sundanese intake, passing <strong>152/152 pre-clinical vignettes (0% under-triage, 0% false-red)</strong>.
+          </li>
+          <li>
+            Zero-cost offline-first stack (Vercel + Google Sheets + WhatsApp) with GPS 0–5 km home-visit booking, reusable as White-Label Clinic PWA (ID) or Non-Diagnostic Intake Kit (USD).
+          </li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3 class="cv-entry-title">Stage 2: QIT KIA — Intrapartum &amp; Delivery Room Quality Suite</h3>
+          <span class="cv-entry-meta">Modular GAS Suite • Dec 2026 Internal Pilot</span>
+        </div>
+        <ul class="cv-list">
+          <li>
+            Built modular Google Apps Script tools for admission HPP/asphyxia risk screening, delivery-room management, partograph adherence, and VSS preeclampsia early warning.
+          </li>
+          <li>
+            Modules completed and scheduled to enter internal pilot testing with maternity teams at Klinik Pratama Cagak starting December 2026.
+          </li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3 class="cv-entry-title">Stage 3: Newborn Screening Follow-Up Case Engine (v6.4b)</h3>
+          <span class="cv-entry-meta">Verified Prototype • 141 Checks (0 Violations)</span>
+        </div>
+        <ul class="cv-list">
+          <li>
+            Thin deterministic layer above ASIK/SIRENE closing a 108-day simulated G6PD follow-up gap via 8 case statuses, named owners, PII rejection, and frozen v5 rules (zero runtime AI).
+          </li>
+          <li>
+            Verified via <strong>141 logic checks</strong> &amp; 1,200-step simulation (33-puskesmas survey); prototype on 30 simulated cases bridging to maternal-newborn CRM, pilot pending DHO approval.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 3. LEADERSHIP & CLINICAL EXPERIENCE -->
+    <section class="cv-section" aria-labelledby="cv-experience-heading">
+      <h2 id="cv-experience-heading" class="cv-section-title">Leadership &amp; Clinical Experience</h2>
+
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3 class="cv-entry-title">Senior Civil-Service Physician — MCH (Cluster 2) &amp; PONED Lead</h3>
+          <span class="cv-entry-meta">Apr 2006 – Present</span>
+        </div>
+        <p class="cv-entry-org">Cianjur District Health Office (Assigned at UPTD Puskesmas Haurwangi since 2019)</p>
+        <ul class="cv-list">
+          <li>
+            Lead Primary Care Maternal &amp; Child Health (Cluster 2) governance and PONED coordination, supervising village midwife referral networks and closed-loop safety audits.
+          </li>
+          <li>
+            Previously led Clinical Care Governance across multidisciplinary teams, standardizing service protocols, infection control, and district newborn-screening diagnostics (33 puskesmas).
+          </li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry-head">
+          <h3 class="cv-entry-title">Founder &amp; Clinic Director</h3>
+          <span class="cv-entry-meta">Apr 2017 – Present</span>
+        </div>
+        <p class="cv-entry-org">Klinik Pratama Cagak &amp; Apotek Zagzag, Karangtengah, Cianjur</p>
+        <ul class="cv-list">
+          <li>
+            Direct an outpatient general, dental, and 24/7 maternity clinic with integrated pharmacy (National Health Insurance / BPJS partner), earning <strong>Highest National Primary-Care Accreditation ("Paripurna", 2023)</strong>.
+          </li>
+          <li>
+            Established the clinic as an official FK Unpad clinical teaching site; coach clinicians and clinic managers in accreditation readiness, emergency drills, and rule-based digital intake.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 4. EDUCATION -->
+    <section class="cv-section" aria-labelledby="cv-education-heading">
+      <h2 id="cv-education-heading" class="cv-section-title">Education</h2>
+      <ul class="cv-edu-list">
+        <li>
+          <span><strong>Master of Management (MM), General Management</strong> — Harapan Bangsa Business School, Bandung</span>
+          <span class="cv-entry-meta">2023 – 2025</span>
+        </li>
+        <li>
+          <span><strong>Doctor of Medicine (MD)</strong> — Faculty of Medicine, Universitas Padjadjaran (UNPAD), Bandung</span>
+          <span class="cv-entry-meta">1995 – 2002</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. CLINICAL CERTIFICATIONS, CORE COMPETENCIES & LANGUAGES -->
+    <section class="cv-section" aria-labelledby="cv-skills-heading">
+      <h2 id="cv-skills-heading" class="cv-section-title">Clinical Certifications, Core Competencies &amp; Languages</h2>
+      <ul class="cv-meta-list">
+        <li>
+          <strong>Clinical Certifications:</strong> ATLS · ACLS · GELS · WHO IMCI/IMNCI (MTBS/MTBM) · OB/GYN Ultrasound · Cervical IVA Screening
+        </li>
+        <li>
+          <strong>Core Competencies:</strong> Primary Care QI &amp; MCH Safety · Clinical Accreditation Governance · Rule-Based Triage &amp; Non-Diagnostic Intake PWAs · Zero-Cost Serverless Architecture · Clinical Coaching
+        </li>
+        <li>
+          <strong>Languages:</strong> Indonesian (Native) · English (Professional Working Proficiency) · Sundanese (Clinical Fluency)
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <script type="module" src="/src/scripts/cv.js"></script>
+</body>
+</html>

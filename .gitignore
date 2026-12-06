@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Local planning docs (kept local to avoid exposing raw contact details in public repo)
+02-MASTER-PROMPT-ANTIGRAVITY-PORTFOLIO.md
+03-PRD-v3.1-DAN-CV-INTERNASIONAL-SINGLE-SOURCE.md

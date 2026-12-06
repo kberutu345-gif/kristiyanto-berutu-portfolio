@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kristiyanto Berutu, MD, MM — Zero-Cost Clinic Intake &amp; Triage PWAs</title>
+  <meta
+    name="description"
+    content="Kristiyanto Berutu, MD, MM — Practicing physician, Paripurna clinic director, and physician-builder creating rule-based, zero-hallucination clinical and patient-intake workflows."
+  />
+  <meta name="author" content="Kristiyanto Berutu, MD, MM" />
+  <meta name="theme-color" content="#FAF8F5" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="canonical" href="/" id="canonical-link" />
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Kristiyanto Berutu, MD, MM — Zero-Cost Clinic Intake &amp; Triage PWAs" />
+  <meta
+    property="og:description"
+    content="Production-tested patient triage, GPS home-visit booking, and rule-based safety workflows running on Google Sheets & WhatsApp—ready to white-label or license."
+  />
+  <meta property="og:image" content="/images/og-clinical-corridor.jpg" id="og-image-meta" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kristiyanto Berutu, MD, MM in clinical white coat" />
+  <meta property="og:url" content="/" id="og-url-meta" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kristiyanto Berutu, MD, MM — Zero-Cost Clinic Intake &amp; Triage PWAs" />
+  <meta
+    name="twitter:description"
+    content="Production-tested patient triage, GPS home-visit booking, and rule-based safety workflows running on Google Sheets & WhatsApp."
+  />
+  <meta name="twitter:image" content="/images/og-clinical-corridor.jpg" id="twitter-image-meta" />
+
+  <!-- Preload Hero LCP portrait -->
+  <link rel="preload" as="image" type="image/webp" href="/images/executive-navy-suit.webp" fetchpriority="high" />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif), Plus Jakarta Sans, Inter, JetBrains Mono (metrics only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+  />
+
+  <link rel="stylesheet" href="/src/styles/main.css" />
+
+  <!-- Structured Data: Person + Physician -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Person", "Physician"],
+      "name": "Kristiyanto Berutu, MD, MM",
+      "givenName": "Kristiyanto",
+      "familyName": "Berutu",
+      "honorificSuffix": "MD, MM",
+      "jobTitle": "Practicing Physician, Clinic Director, and Physician-Builder",
+      "description": "20+ years frontline physician, top-accredited primary-care clinic director, and physician-builder creating rule-based, zero-hallucination clinical and patient-intake workflows.",
+      "medicalSpecialty": [
+        "PrimaryCare",
+        "PublicHealth",
+        "Obstetric"
+      ],
+      "image": "/images/og-clinical-corridor.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/kristiyanto-berutu-md/",
+        "https://klinikcagak.my.id/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cianjur",
+        "addressRegion": "West Java",
+        "addressCountry": "ID"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universitas Padjadjaran"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harapan Bangsa Business School"
+        }
+      ],
+      "worksFor": [
+        {
+          "@type": "GovernmentOrganization",
+          "name": "Cianjur District Health Office (UPTD Puskesmas Haurwangi)"
+        },
+        {
+          "@type": "MedicalClinic",
+          "name": "Klinik Pratama Cagak & Apotek Zagzag"
+        }
+      ],
+      "knowsLanguage": ["Indonesian", "English", "Sundanese"]
+    }
+  </script>
+</head>
+<body class="bg-cream text-ink antialiased selection:bg-emerald-clinical selection:text-white">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       SECTION 1: CLEAN FLOATING WHITE PILL NAVBAR (Zero colliding dots)
+       ===================================================================== -->
+  <header class="sticky top-0 z-50 px-4 pt-3 pb-2">
+    <div class="mx-auto max-w-[1120px]">
+      <nav
+        aria-label="Primary navigation"
+        class="flex items-center justify-between gap-4 rounded-full border border-paper-border bg-white/95 px-3 py-2 shadow-[0_4px_20px_-10px_rgba(24,24,27,0.12)] backdrop-blur-sm sm:px-5"
+      >
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-2.5 text-ink no-underline">
+          <picture>
+            <source srcset="/images/executive-navy-suit-avatar.webp" type="image/webp" />
+            <img
+              src="/images/executive-navy-suit.jpg"
+              alt="Kristiyanto Berutu, MD, MM"
+              width="34"
+              height="34"
+              decoding="async"
+              class="h-8.5 w-8.5 shrink-0 rounded-full border border-paper-border object-cover object-top"
+            />
+          </picture>
+          <span class="font-display text-sm font-bold tracking-tight text-ink sm:text-[15px]">
+            Kristiyanto Berutu, MD, MM
+          </span>
+        </a>
+
+        <!-- Desktop Links (clean spacing, zero decorative dots) -->
+        <ul class="hidden items-center gap-7 text-sm font-medium text-ink-muted md:flex">
+          <li><a href="#systems" class="transition-colors hover:text-ink">Live App</a></li>
+          <li><a href="#safety-tools" class="transition-colors hover:text-ink">Systems</a></li>
+          <li><a href="#credentials" class="transition-colors hover:text-ink">Credentials</a></li>
+          <li><a href="/cv.html" class="transition-colors hover:text-emerald-clinical">Executive CV</a></li>
+        </ul>
+
+        <!-- Right: Single Primary CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-2">
+          <a
+            href="#offers"
+            class="btn-primary hidden rounded-full px-4 py-2 text-xs sm:inline-flex sm:text-sm"
+          >
+            Get Kit / License
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Toggle navigation menu"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-paper-border bg-white text-ink md:hidden"
+          >
+            <svg id="menu-icon-open" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <svg id="menu-icon-close" class="hidden h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6l-12 12" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Drawer -->
+      <div
+        id="mobile-nav-drawer"
+        hidden
+        class="mt-2 rounded-2xl border border-paper-border bg-white p-4 shadow-md md:hidden"
+      >
+        <ul class="flex flex-col gap-1 text-sm font-medium text-ink">
+          <li><a href="#systems" class="mobile-nav-link block rounded-lg px-3 py-2.5 hover:bg-cream">Live App</a></li>
+          <li><a href="#safety-tools" class="mobile-nav-link block rounded-lg px-3 py-2.5 hover:bg-cream">Systems</a></li>
+          <li><a href="#credentials" class="mobile-nav-link block rounded-lg px-3 py-2.5 hover:bg-cream">Credentials</a></li>
+          <li><a href="/cv.html" class="mobile-nav-link block rounded-lg px-3 py-2.5 text-emerald-clinical hover:bg-cream">Executive CV</a></li>
+        </ul>
+        <div class="mt-3 border-t border-paper-border pt-3">
+          <a href="#offers" class="mobile-nav-link btn-primary w-full rounded-full px-4 py-2.5 text-sm">
+            Get Kit / License
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         SECTION 2: WARM EDITORIAL HERO SPLIT + FLOATING CREDENTIAL BADGE
+         ===================================================================== -->
+    <section id="top" aria-labelledby="hero-heading" class="px-4 pt-6 pb-14 sm:pt-10 sm:pb-20">
+      <div class="mx-auto grid max-w-[1120px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <!-- Left Column (58% -> 7 cols) -->
+        <div class="lg:col-span-7">
+          <p class="font-display text-xs font-semibold tracking-wider uppercase text-berry sm:text-[13px]">
+            PRACTICING PHYSICIAN (MD, MM) • CLINIC OWNER • BUILDER
+          </p>
+
+          <h1
+            id="hero-heading"
+            class="font-editorial mt-4 text-[2.35rem] leading-[1.09] font-semibold text-ink sm:text-[3.1rem] lg:text-[3.4rem]"
+          >
+            Launch a Patient Intake &amp; Triage App <span class="text-emerald-clinical">with $0 monthly server cost.</span>
+          </h1>
+
+          <p class="prose-measure mt-5 text-[16px] leading-relaxed text-ink-muted sm:text-[17.5px]">
+            Built from 20+ years of frontline clinic governance. Deploy a white-label WhatsApp &amp; Google Sheets booking system for your clinic, or license the non-diagnostic starter kit for global clients.
+          </p>
+
+          <!-- 2 Pill CTAs -->
+          <div class="mt-7 flex flex-wrap items-center gap-3.5">
+            <a
+              href="#offers"
+              class="btn-primary rounded-full px-6 py-3.5 text-sm shadow-xs"
+            >
+              Get White-Label or Starter Kit <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              href="https://klinikcagak.my.id/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline-light rounded-full px-6 py-3.5 text-sm"
+            >
+              Inspect Live Clinic App (ID) <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <!-- 3 Compact Proof Metrics (JetBrains Mono strictly for numbers) -->
+          <dl class="mt-9 grid grid-cols-1 gap-4 border-t border-paper-border pt-6 sm:grid-cols-3 sm:gap-6">
+            <div>
+              <dt class="font-mono text-xl font-semibold tracking-tight text-ink">$0 / Rp0</dt>
+              <dd class="mt-1 text-xs leading-snug text-ink-muted">
+                Monthly server &amp; database fees
+              </dd>
+            </div>
+            <div>
+              <dt class="font-mono text-xl font-semibold tracking-tight text-emerald-clinical">0% Under-Triage</dt>
+              <dd class="mt-1 text-xs leading-snug text-ink-muted">
+                Validated across 152 clinical test cases
+              </dd>
+            </div>
+            <div>
+              <dt class="font-mono text-xl font-semibold tracking-tight text-ink">Top-Accredited</dt>
+              <dd class="mt-1 text-xs leading-snug text-ink-muted">
+                Built by a Paripurna Clinic Director (MD, MM)
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Right Column (42% -> 5 cols): 4:5 Portrait + Offset Backdrop + Floating Credential Card -->
+        <div class="mx-auto w-full max-w-[390px] lg:col-span-5 lg:max-w-none">
+          <div class="relative pr-3 pb-3">
+            <!-- Soft Offset Accent Backdrop -->
+            <div class="hero-photo-backdrop" aria-hidden="true"></div>
+
+            <!-- Main 4:5 Portrait -->
+            <div class="relative overflow-hidden rounded-2xl border border-paper-border bg-white shadow-sm">
+              <picture>
+                <source srcset="/images/executive-navy-suit.webp" type="image/webp" />
+                <img
+                  src="/images/executive-navy-suit.jpg"
+                  alt="Kristiyanto Berutu, MD, MM in navy executive suit"
+                  width="800"
+                  height="1201"
+                  fetchpriority="high"
+                  decoding="async"
+                  class="aspect-[4/5] w-full object-cover object-top"
+                />
+              </picture>
+            </div>
+
+            <!-- Floating White Credential Badge (Bottom-Left) -->
+            <div class="floating-credential-card absolute bottom-6 -left-3 z-10 max-w-[92%] rounded-xl px-4 py-3 sm:-left-6">
+              <p class="font-display text-sm font-bold text-ink">
+                Kristiyanto Berutu, MD, MM
+              </p>
+              <p class="mt-0.5 text-xs text-ink-muted">
+                20+ Yrs Frontline MD • Paripurna Clinic Director
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: "SEE INSIDE THE LIVE SYSTEM" (#systems) — 3 REAL PHONE SCREENS
+         ===================================================================== -->
+    <section id="systems" aria-labelledby="systems-heading" class="border-y border-paper-border bg-linen/65 px-4 py-16 sm:py-20">
+      <div class="mx-auto max-w-[1120px]">
+        <!-- Centered Editorial Header -->
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-display text-xs font-semibold tracking-wider uppercase text-emerald-clinical">
+            Live Production Clinic PWA
+          </p>
+          <h2
+            id="systems-heading"
+            class="font-editorial mt-2.5 text-3xl font-semibold text-ink sm:text-[2.6rem] sm:leading-[1.12]"
+          >
+            See inside <span class="text-emerald-clinical">Klinik Cagak KIA (v24).</span>
+          </h2>
+          <p class="mt-3 text-base text-ink-muted">
+            Live outpatient triage, GPS home-visit booking, and digital visit passport—powered by a zero-cost serverless stack.
+          </p>
+        </div>
+
+        <!-- 3 Real Smartphone Mockup Frames Side-by-Side -->
+        <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-6 lg:gap-10">
+          <!-- Phone 1 -->
+          <figure class="flex flex-col items-center">
+            <div class="phone-mockup">
+              <div class="phone-mockup-notch" aria-hidden="true"></div>
+              <div class="phone-mockup-screen">
+                <picture>
+                  <source srcset="/images/app-screen-1.webp" type="image/webp" />
+                  <img
+                    src="/images/app-screen-1.jpeg"
+                    alt="Klinik Cagak KIA PWA screen 1 showing 3-second clarity patient entry"
+                    width="540"
+                    height="1170"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+            </div>
+            <figcaption class="mt-4 text-center">
+              <span class="font-mono text-xs font-semibold text-emerald-clinical">01</span>
+              <p class="mt-0.5 font-display text-sm font-semibold text-ink">
+                3-Second Clarity Patient Entry
+              </p>
+            </figcaption>
+          </figure>
+
+          <!-- Phone 2 -->
+          <figure class="flex flex-col items-center">
+            <div class="phone-mockup">
+              <div class="phone-mockup-notch" aria-hidden="true"></div>
+              <div class="phone-mockup-screen">
+                <picture>
+                  <source srcset="/images/app-screen-2.webp" type="image/webp" />
+                  <img
+                    src="/images/app-screen-2.jpeg"
+                    alt="Klinik Cagak KIA PWA screen 2 showing 3-branch triage and voice or Sundanese intake"
+                    width="540"
+                    height="1170"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+            </div>
+            <figcaption class="mt-4 text-center">
+              <span class="font-mono text-xs font-semibold text-emerald-clinical">02</span>
+              <p class="mt-0.5 font-display text-sm font-semibold text-ink">
+                3-Branch Triage &amp; Voice/Sundanese Intake
+              </p>
+            </figcaption>
+          </figure>
+
+          <!-- Phone 3 -->
+          <figure class="flex flex-col items-center">
+            <div class="phone-mockup">
+              <div class="phone-mockup-notch" aria-hidden="true"></div>
+              <div class="phone-mockup-screen">
+                <picture>
+                  <source srcset="/images/app-screen-3.webp" type="image/webp" />
+                  <img
+                    src="/images/app-screen-3.jpeg"
+                    alt="Klinik Cagak KIA PWA screen 3 showing automatic GPS radius and zone estimator"
+                    width="540"
+                    height="1170"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+            </div>
+            <figcaption class="mt-4 text-center">
+              <span class="font-mono text-xs font-semibold text-emerald-clinical">03</span>
+              <p class="mt-0.5 font-display text-sm font-semibold text-ink">
+                Auto GPS Radius &amp; Zone Estimator
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Compact Rounded Icon Pills Strip -->
+        <ul class="mt-10 flex flex-wrap items-center justify-center gap-2.5" aria-label="Live system features">
+          <li class="feature-pill">
+            <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span>Deterministic Guardrail (<span class="font-mono text-xs font-semibold">152/152</span>)</span>
+          </li>
+          <li class="feature-pill">
+            <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="5" y="2" width="14" height="20" rx="2" />
+              <path d="M12 18h.01" />
+            </svg>
+            <span>No App Store Needed (Offline PWA)</span>
+          </li>
+          <li class="feature-pill">
+            <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>GPS <span class="font-mono text-xs font-semibold">0–5 km</span> Home-Visit Quote</span>
+          </li>
+          <li class="feature-pill">
+            <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M7 9h10M7 13h6" />
+            </svg>
+            <span>Digital Visit Passport</span>
+          </li>
+          <li class="feature-pill">
+            <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M9 12h6M12 9v6" />
+            </svg>
+            <span>Zero Monthly Server Cost</span>
+          </li>
+        </ul>
+
+        <!-- Prominent Live App CTA -->
+        <div class="mt-8 text-center">
+          <a
+            href="https://klinikcagak.my.id/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary rounded-full px-7 py-3.5 text-sm shadow-xs"
+          >
+            Open Live Production App <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: CLINICAL SAFETY TOOLS & PROTOTYPES (2 Equal White Cards)
+         ===================================================================== -->
+    <section id="safety-tools" aria-labelledby="safety-tools-heading" class="px-4 py-16 sm:py-20">
+      <div class="mx-auto max-w-[1120px]">
+        <div class="mb-10 max-w-2xl">
+          <p class="font-display text-xs font-semibold tracking-wider uppercase text-berry">
+            In-Facility &amp; Post-Discharge Systems
+          </p>
+          <h2
+            id="safety-tools-heading"
+            class="font-editorial mt-2 text-3xl font-semibold text-ink sm:text-[2.45rem] sm:leading-[1.14]"
+          >
+            Clinical Safety Tools &amp; <span class="text-emerald-clinical">Prototypes.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">
+          <!-- Left White Card: QIT KIA -->
+          <article class="editorial-card flex flex-col justify-between rounded-2xl p-6 sm:p-8">
+            <div>
+              <span class="inline-flex items-center rounded-full bg-berry-soft px-3 py-1 font-display text-xs font-semibold text-berry">
+                Internal Facility Pilot • Dec 2026
+              </span>
+
+              <h3 class="font-editorial mt-4 text-2xl font-semibold text-ink">
+                QIT KIA — Intrapartum &amp; Delivery Room Suite
+              </h3>
+
+              <p class="mt-3 text-[15px] leading-relaxed text-ink-muted">
+                A modular, zero-subscription Google Apps Script suite built to standardize primary-care delivery-room risk checks and rapid emergency escalation. Core modules are complete and scheduled to enter internal pilot testing at Klinik Pratama Cagak starting December 2026.
+              </p>
+
+              <!-- 4 Rounded Feature Pills -->
+              <ul class="mt-6 flex flex-wrap gap-2" aria-label="QIT KIA clinical modules">
+                <li class="rounded-full border border-paper-border bg-cream px-3.5 py-1.5 text-xs font-medium text-ink">Admission HPP/Asphyxia Risk</li>
+                <li class="rounded-full border border-paper-border bg-cream px-3.5 py-1.5 text-xs font-medium text-ink">Delivery Room Governance</li>
+                <li class="rounded-full border border-paper-border bg-cream px-3.5 py-1.5 text-xs font-medium text-ink">Partograph Adherence</li>
+                <li class="rounded-full border border-paper-border bg-cream px-3.5 py-1.5 text-xs font-medium text-ink">VSS Preeclampsia Early Warning</li>
+              </ul>
+            </div>
+
+            <div class="mt-8 border-t border-paper-border pt-5">
+              <a
+                href="#inquiry-panel"
+                data-select-track="QIT KIA Walkthrough / Async Clinical Guardrail"
+                class="btn-outline-light rounded-full px-5 py-2.5 text-sm"
+              >
+                Request Walkthrough <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Right White Card: Newborn Screening v6.4b + Bright Inline Video -->
+          <article class="editorial-card flex flex-col justify-between rounded-2xl p-6 sm:p-8">
+            <div>
+              <span class="inline-flex items-center rounded-full bg-emerald-soft px-3 py-1 font-display text-xs font-semibold text-emerald-clinical">
+                Verified Prototype • <span class="ml-1 font-mono">141</span>&nbsp;Checks
+              </span>
+
+              <h3 class="font-editorial mt-4 text-2xl font-semibold text-ink">
+                Newborn Screening Follow-Up Case Engine (v6.4b)
+              </h3>
+
+              <p class="mt-3 text-[15px] leading-relaxed text-ink-muted">
+                A deterministic suspect-case follow-up tracker for Congenital Hypothyroidism (CH/SHK) and G6PD deficiency that closes a 108-day simulated contact delay with zero AI at runtime and strict PII rejection. Currently a verified prototype on 30 simulated cases (<span class="font-mono text-xs font-semibold text-ink">141</span> logic checks, <span class="font-mono text-xs font-semibold text-ink">0</span> violations; 33-puskesmas survey), with district field pilot pending written Health Office approval.
+              </p>
+
+              <!-- Bright, Clear Inline Lite YouTube Embed (ejm3rMdjuno) -->
+              <div class="mt-5">
+                <div
+                  class="yt-facade-light"
+                  id="yt-facade-newborn"
+                  data-youtube-id="ejm3rMdjuno"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Watch 3-minute walkthrough demo for Newborn Screening Follow-Up Case Engine v6.4b"
+                >
+                  <img
+                    src="https://i.ytimg.com/vi/ejm3rMdjuno/hqdefault.jpg"
+                    alt="Bright preview of the 3-minute demo for Newborn Screening Follow-Up Case Engine v6.4b"
+                    width="480"
+                    height="360"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="yt-facade-light-overlay">
+                    <span class="yt-play-pill">
+                      <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                      <span>Watch 3-Min Demo</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 space-y-3 border-t border-paper-border pt-5">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  id="watch-demo-btn"
+                  class="btn-outline-light rounded-full px-4 py-2.5 text-sm"
+                >
+                  Watch 3-Min Demo
+                </button>
+                <a
+                  href="https://script.google.com/macros/s/AKfycbwc7e6eDVrpUImKC4-5jpy8Q2yZscYIkEYIPRlDIOabGMILo9jG1qwY52T7gATv7LLycQ/exec"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary rounded-full px-5 py-2.5 text-sm"
+                >
+                  Try Guest Prototype <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+
+              <!-- Subtle verified reference links (zero clutter) -->
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-ink-muted">
+                <a
+                  href="https://youtu.be/ejm3rMdjuno"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline decoration-paper-border underline-offset-4 hover:text-emerald-clinical"
+                >YouTube ↗</a>
+                <a
+                  href="https://storage.googleapis.com/vision-hack2skill-production/innovator/USER01502569/1795188640299-H2SDeckNewbornScreeningCaseEngine6.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline decoration-paper-border underline-offset-4 hover:text-emerald-clinical"
+                >Pitch Deck (PDF) ↗</a>
+                <a
+                  href="https://drive.google.com/file/d/1DMfVbklvQy-wRvoNwKFQhvJmormpl9aJ/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline decoration-paper-border underline-offset-4 hover:text-emerald-clinical"
+                >Technical Docs (EN) ↗</a>
+                <a
+                  href="https://script.google.com/macros/s/AKfycbw9MHOECXVs37UB54pjY7xfTPSndYQByRcWCr15aqgU_vUPiu10jbxyowzNKw9GIhn5uw/exec"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline decoration-paper-border underline-offset-4 hover:text-emerald-clinical"
+                >Frozen Engine (v5) ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: PHYSICIAN TRACK RECORD (#credentials) — CLEAN 2-COLUMN SPLIT
+         ===================================================================== -->
+    <section id="credentials" aria-labelledby="credentials-heading" class="border-y border-paper-border bg-white px-4 py-16 sm:py-20">
+      <div class="mx-auto grid max-w-[1120px] grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <!-- Left Column: White Coat Portrait cleanly framed -->
+        <div class="mx-auto w-full max-w-[360px] lg:col-span-5 lg:max-w-none">
+          <div class="portrait-dark-frame rounded-2xl shadow-sm">
+            <picture>
+              <source srcset="/images/hero-white-coat-dark.webp" type="image/webp" />
+              <img
+                src="/images/hero-white-coat-dark.png"
+                alt="Kristiyanto Berutu, MD, MM in clinical white coat"
+                width="900"
+                height="1351"
+                loading="lazy"
+                decoding="async"
+                class="aspect-[4/5] w-full object-cover object-top"
+              />
+            </picture>
+          </div>
+        </div>
+
+        <!-- Right Column: 4 Core Track-Record Points + Executive CV CTA -->
+        <div class="lg:col-span-7">
+          <p class="font-display text-xs font-semibold tracking-wider uppercase text-emerald-clinical">
+            Physician Track Record
+          </p>
+          <h2
+            id="credentials-heading"
+            class="font-editorial mt-2 text-3xl font-semibold text-ink sm:text-[2.45rem] sm:leading-[1.14]"
+          >
+            Built by a practicing physician, <span class="text-emerald-clinical">not an outsider.</span>
+          </h2>
+
+          <ul class="mt-7 divide-y divide-paper-border border-y border-paper-border">
+            <li class="py-4">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-display text-base font-bold text-ink">
+                  Senior Civil-Service Physician — Cianjur District Health Office
+                </h3>
+                <span class="font-mono text-xs text-ink-muted">2006 – Present</span>
+              </div>
+              <p class="mt-1 text-sm text-ink-muted">
+                Leading Maternal &amp; Child Health (Cluster 2) and PONED coordination at UPTD Puskesmas Haurwangi since 2019; previously led Clinical Care Governance across multidisciplinary primary-care teams.
+              </p>
+            </li>
+
+            <li class="py-4">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-display text-base font-bold text-ink">
+                  Founder &amp; Director — Klinik Pratama Cagak &amp; Apotek Zagzag
+                </h3>
+                <span class="font-mono text-xs text-ink-muted">2017 – Present</span>
+              </div>
+              <p class="mt-1 text-sm text-ink-muted">
+                National Health Insurance (BPJS)-partnered outpatient &amp; 24/7 maternity clinic earning Indonesia's Highest National Primary-Care Accreditation (<strong class="font-semibold text-ink">"Paripurna", 2023</strong>).
+              </p>
+            </li>
+
+            <li class="py-4">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-display text-base font-bold text-ink">
+                  Clinical Teaching Preceptor — FK Unpad Official Teaching Site
+                </h3>
+                <span class="font-mono text-xs text-ink-muted">Faculty Partner</span>
+              </div>
+              <p class="mt-1 text-sm text-ink-muted">
+                Coaching physicians, midwives, nurses, and clinic managers in accreditation readiness, obstetric-neonatal emergency drills, and rule-based digital intake workflows.
+              </p>
+            </li>
+
+            <li class="py-4">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-display text-base font-bold text-ink">
+                  Master of Management (MM) &amp; Doctor of Medicine (MD)
+                </h3>
+                <span class="font-mono text-xs text-ink-muted">MM 2025 • MD 2002</span>
+              </div>
+              <p class="mt-1 text-sm text-ink-muted">
+                Harapan Bangsa Business School &amp; Universitas Padjadjaran; certified in ATLS, ACLS, GELS, WHO IMCI/IMNCI (MTBS/MTBM), OB/GYN Ultrasound, and Cervical IVA Screening.
+              </p>
+            </li>
+          </ul>
+
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <a href="/cv.html" class="btn-primary rounded-full px-6 py-3 text-sm">
+              Open 1-Page Executive CV (PDF)
+            </a>
+            <span class="font-display text-xs font-medium tracking-wide text-ink-muted">
+              ATS-FRIENDLY • PRINT-READY A4 &amp; US LETTER
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: BUYER OFFERS (#offers) — CONTRASTING 2-CARD SPLIT + ASYNC BRIEF
+         ===================================================================== -->
+    <footer id="offers" aria-labelledby="offers-heading" class="px-4 pt-16 pb-20 sm:pt-20">
+      <div class="mx-auto max-w-[1120px]">
+        <!-- Offers Header -->
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-display text-xs font-semibold tracking-wider uppercase text-berry">
+            Async-First Product &amp; Licensing Offers
+          </p>
+          <h2
+            id="offers-heading"
+            class="font-editorial mt-2 text-3xl font-semibold text-ink sm:text-[2.6rem] sm:leading-[1.12]"
+          >
+            Two ways to deploy <span class="text-emerald-clinical">with zero server bloat.</span>
+          </h2>
+          <p class="mt-3 text-base text-ink-muted">
+            Handled 100% asynchronously via written specifications, email, and WhatsApp—clear deliverables, no unnecessary calls.
+          </p>
+        </div>
+
+        <!-- 2 Contrasting Offer Cards (Light vs. Deep Emerald Dark) -->
+        <div class="mt-11 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">
+          <!-- Left Card (White — Indonesia) -->
+          <article class="editorial-card flex flex-col justify-between rounded-3xl p-7 sm:p-9">
+            <div>
+              <span class="inline-flex items-center rounded-full bg-emerald-soft px-3 py-1 font-display text-xs font-semibold text-emerald-clinical">
+                Indonesia • Klinik Pratama &amp; TPMB
+              </span>
+
+              <h3 class="font-editorial mt-4 text-2xl font-semibold text-ink sm:text-[1.75rem]">
+                White-Label 24/7 Clinic &amp; Midwife App
+              </h3>
+
+              <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+                Stop losing night-shift patients to slow manual WhatsApp replies.
+              </p>
+
+              <ul class="mt-6 space-y-3 text-sm text-ink">
+                <li class="flex items-start gap-2.5">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7" /></svg>
+                  <span>Branded with your clinic name, logo, WhatsApp &amp; GPS zone</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7" /></svg>
+                  <span>Patient triage, appointment booking &amp; digital visit passport</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7" /></svg>
+                  <span>Connected to your own Google Sheets (setup in 1 business day)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 border-t border-paper-border pt-6">
+              <a
+                href="#inquiry-panel"
+                data-select-track="White-Label 24/7 Clinic &amp; Midwife PWA (Indonesia)"
+                class="btn-primary w-full rounded-full px-6 py-3.5 text-sm"
+              >
+                Request Clinic Setup <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Right Card (Deep Emerald/Charcoal — Global USD) -->
+          <article class="offer-card-dark surface-dark flex flex-col justify-between rounded-3xl p-7 text-white sm:p-9">
+            <div>
+              <span class="inline-flex items-center rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 font-display text-xs font-semibold text-emerald-200">
+                Global USD • Developers &amp; HealthTech Agencies
+              </span>
+
+              <h3 class="font-editorial mt-4 text-2xl font-semibold text-white sm:text-[1.75rem]">
+                Non-Diagnostic Clinic Intake Starter Kit
+              </h3>
+
+              <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">
+                Ship a high-converting healthcare booking PWA for clients without SaaS bloat.
+              </p>
+
+              <ul class="mt-6 space-y-3 text-sm text-zinc-100">
+                <li class="flex items-start gap-2.5">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7" /></svg>
+                  <span>Clean English serverless codebase (Vercel + Sheets + WhatsApp)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7" /></svg>
+                  <span>Built-in GPS radius quote calculator &amp; digital visit passport</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5L20 7" /></svg>
+                  <span>Non-diagnostic intake flow (avoids FDA/HIPAA clinical device traps)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 border-t border-white/10 pt-6">
+              <a
+                href="#inquiry-panel"
+                data-select-track="Non-Diagnostic Clinic Concierge PWA Starter Kit (Global USD)"
+                class="btn-on-dark w-full rounded-full px-6 py-3.5 text-sm"
+              >
+                License Starter Kit (USD) <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Async-First Contact Bar & Short Brief Form -->
+        <div id="inquiry-panel" class="editorial-card mt-8 rounded-3xl p-6 sm:p-9">
+          <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <!-- Left: Anti-Scraping Direct Channels -->
+            <div class="flex flex-col justify-between lg:col-span-5">
+              <div>
+                <p class="font-display text-xs font-semibold tracking-wider uppercase text-emerald-clinical">
+                  Async-First Direct Contact (UTC+7)
+                </p>
+                <h3 class="font-editorial mt-2 text-2xl font-semibold text-ink">
+                  Start with a written brief.
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+                  Send your clinic details or licensing scope via the short form, email, or WhatsApp. Written replies within 1 business day.
+                </p>
+
+                <!-- Anti-Scraping Contact Bar (assembled strictly in JS at runtime) -->
+                <div class="mt-6 flex flex-col gap-2.5">
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    class="btn-outline-light w-full justify-between rounded-xl px-4 py-3 text-sm"
+                  >
+                    <span class="flex items-center gap-2.5">
+                      <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      </svg>
+                      <span id="copy-email-label">1-Click Copy Email</span>
+                    </span>
+                    <span id="email-toast" class="toast-badge rounded-full bg-emerald-clinical px-2.5 py-0.5 font-display text-[11px] font-semibold text-white" data-visible="false" aria-live="polite">
+                      Copied!
+                    </span>
+                  </button>
+
+                  <a
+                    href="https://www.linkedin.com/in/kristiyanto-berutu-md/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline-light w-full justify-between rounded-xl px-4 py-3 text-sm"
+                  >
+                    <span class="flex items-center gap-2.5">
+                      <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17V10.17H6.07V17H8.34M7.21 9.23A1.32 1.32 0 1 0 7.21 6.59A1.32 1.32 0 1 0 7.21 9.23M18 17V13.15C18 11.09 16.9 10.02 15.17 10.02C13.86 10.02 13.28 10.74 12.95 11.26V10.17H10.68C10.71 10.81 10.68 17 10.68 17H12.95V13.19C12.95 12.98 12.97 12.78 13.03 12.63C13.19 12.22 13.56 11.8 14.18 11.8C15 11.8 15.32 12.42 15.32 13.34V17H18Z" />
+                      </svg>
+                      <span>LinkedIn Profile</span>
+                    </span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+
+                  <button
+                    type="button"
+                    id="reveal-wa-btn"
+                    data-revealed="false"
+                    class="btn-outline-light w-full justify-between rounded-xl px-4 py-3 text-sm"
+                  >
+                    <span class="flex items-center gap-2.5">
+                      <svg class="h-4 w-4 text-emerald-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                      </svg>
+                      <span id="reveal-wa-label">Click-to-Reveal WhatsApp</span>
+                    </span>
+                    <span id="reveal-wa-hint" class="text-xs font-medium text-ink-muted">Protected</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="mt-7 border-t border-paper-border pt-4 text-xs text-ink-muted">
+                <p class="font-semibold text-ink">Kristiyanto Berutu, MD, MM</p>
+                <p class="mt-0.5">Cianjur, West Java, Indonesia (UTC+7) • <a href="/cv.html" class="text-emerald-clinical underline underline-offset-4">1-Page Executive CV</a></p>
+              </div>
+            </div>
+
+            <!-- Right: Short Written Brief Form -->
+            <div class="rounded-2xl border border-paper-border bg-cream/70 p-5 sm:p-6 lg:col-span-7">
+              <form id="collaboration-form" class="space-y-4" novalidate>
+                <!-- Spam Honeypot -->
+                <div class="hidden" aria-hidden="true">
+                  <label for="field-gotcha">Leave this field empty</label>
+                  <input type="text" id="field-gotcha" name="_gotcha" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="field-name" class="block text-xs font-semibold text-ink">
+                      Name <span class="text-berry">*</span>
+                    </label>
+                    <input
+                      id="field-name"
+                      name="name"
+                      type="text"
+                      required
+                      autocomplete="name"
+                      placeholder="Your name"
+                      class="mt-1.5 w-full rounded-xl border border-paper-border bg-white px-3.5 py-2.5 text-sm text-ink placeholder-zinc-400 focus:border-emerald-clinical"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="field-org" class="block text-xs font-semibold text-ink">
+                      Clinic / Agency <span class="text-berry">*</span>
+                    </label>
+                    <input
+                      id="field-org"
+                      name="organization"
+                      type="text"
+                      required
+                      autocomplete="organization"
+                      placeholder="e.g. Klinik Pratama / Agency"
+                      class="mt-1.5 w-full rounded-xl border border-paper-border bg-white px-3.5 py-2.5 text-sm text-ink placeholder-zinc-400 focus:border-emerald-clinical"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="field-track" class="block text-xs font-semibold text-ink">
+                    Offer / Track <span class="text-berry">*</span>
+                  </label>
+                  <select
+                    id="field-track"
+                    name="track"
+                    required
+                    class="mt-1.5 w-full rounded-xl border border-paper-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-emerald-clinical"
+                  >
+                    <option value="White-Label 24/7 Clinic & Midwife PWA (Indonesia)">White-Label 24/7 Clinic &amp; Midwife PWA (Indonesia)</option>
+                    <option value="Non-Diagnostic Clinic Concierge PWA Starter Kit (Global USD)">Non-Diagnostic Clinic Concierge PWA Starter Kit (Global USD)</option>
+                    <option value="QIT KIA Walkthrough / Async Clinical Guardrail">QIT KIA Walkthrough / Async Clinical Guardrail</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="field-message" class="block text-xs font-semibold text-ink">
+                    Brief Scope <span class="text-berry">*</span>
+                  </label>
+                  <textarea
+                    id="field-message"
+                    name="message"
+                    rows="3"
+                    required
+                    placeholder="Share your clinic services, target region/language, or starter-kit question..."
+                    class="mt-1.5 w-full rounded-xl border border-paper-border bg-white px-3.5 py-2.5 text-sm text-ink placeholder-zinc-400 focus:border-emerald-clinical"
+                  ></textarea>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                  <button type="submit" id="form-submit-btn" class="btn-primary rounded-full px-6 py-2.5 text-sm">
+                    Send Written Brief
+                  </button>
+                  <span class="text-xs text-ink-muted">Opens email draft + 1-click copy</span>
+                </div>
+
+                <!-- Live Status & Fallback Panel -->
+                <div
+                  id="form-feedback"
+                  hidden
+                  role="status"
+                  aria-live="polite"
+                  class="rounded-xl border border-emerald-clinical/30 bg-emerald-soft p-4 text-sm text-ink"
+                >
+                  <p id="form-feedback-text" class="leading-relaxed"></p>
+                  <div id="form-fallback-actions" hidden class="mt-3 flex flex-wrap gap-2.5">
+                    <button
+                      type="button"
+                      id="copy-inquiry-btn"
+                      class="btn-outline-light rounded-full px-4 py-1.5 text-xs"
+                    >
+                      1-Click Copy Inquiry Text
+                    </button>
+                    <a
+                      id="open-mailto-btn"
+                      href="#"
+                      class="btn-primary rounded-full px-4 py-1.5 text-xs"
+                    >
+                      Open Email Draft ↗
+                    </a>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="/src/scripts/main.js"></script>
+</body>
+</html>
